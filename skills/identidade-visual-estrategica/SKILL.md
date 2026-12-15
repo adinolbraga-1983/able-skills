@@ -1,6 +1,6 @@
 ---
 name: identidade-visual-estrategica
-description: Identidade visual guiada por estratégia — posicionamento e promessa antes do desenho, território verbal e visual, construção do símbolo com ideia (geometria, metáfora, redução, favicon e avatar), sistema tipográfico e cromático com acessibilidade, aplicações que provam o sistema (social, papelaria, site, embalagem), brandbook enxuto, brand guidelines construídos com IA a partir de decisão aprovada (prompts por seção, conferência de códigos, licenças e WCAG) e apresentação de case que vende o raciocínio (reel, carrossel e portfólio, ideia central nomeável, sistema em movimento, sem inventar métrica). Use quando o usuário pedir identidade visual, logo com conceito, rebranding, sistema de marca, brandbook, brand guidelines, prompts para guideline, apresentação de case no Behance ou avaliação de identidade de referência.
+description: Identidade visual guiada por estratégia — posicionamento e promessa antes do desenho, território verbal e visual, construção do símbolo com ideia (geometria, metáfora, redução, favicon e avatar), sistema tipográfico e cromático com acessibilidade, aplicações que provam o sistema (social, papelaria, site, embalagem), brandbook enxuto, brand guidelines construídos com IA a partir de decisão aprovada (prompts por seção, conferência de códigos, licenças e WCAG) e apresentação de case que vende o raciocínio (reel, carrossel e portfólio, ideia central nomeável, sistema em movimento, reel-inventário que prova escopo nomeando os componentes, sem inventar métrica). Use quando o usuário pedir identidade visual, logo com conceito, rebranding, sistema de marca, brandbook, brand guidelines, prompts para guideline, apresentação de case no Behance ou avaliação de identidade de referência.
 ---
 
 # Identidade visual estratégica: estratégia antes do desenho
@@ -151,6 +151,24 @@ Reel de case tem 10 a 20 segundos para provar sistema, não para explicar tudo. 
 4. **CTA (últimos 2–3s)** — uma chamada só: DM aberta, link na bio ou WhatsApp, com o logo assinando. Duas chamadas no fecho é nenhuma.
 
 O mesmo roteiro vira carrossel trocando tempo por slide (ver `carrossel-de-conteudo-ia`: capa-gancho, uma ideia por slide, CTA único no fecho) e entra na pauta como ativo recorrente de prova, não como post solto (ver `usina-de-conteudo-ia`: case é a estação que transforma entrega em prospecção).
+
+### Reel-inventário: provar escopo nomeando o sistema
+
+Formato alternativo ao roteiro narrativo, útil quando o objetivo é provar **completude da entrega**, não contar a estratégia: o designer aparece em cena e nomeia, um por um e em sequência rápida (cerca de um item por segundo, 10 a 15 segundos no total), cada componente do sistema enquanto a lâmina correspondente entra na tela. A ordem que funciona vai do núcleo à aplicação:
+
+1. **Logo principal** — a assinatura completa, já na cor oficial.
+2. **Símbolo isolado** — a versão reduzida que vira avatar, favicon e selo.
+3. **Clima e tom** — painel de referências e a frase de posicionamento que amarra o sistema.
+4. **Sistema de cor** — paleta nomeada por função, não só amostras soltas.
+5. **Grafismo/padrão** — o elemento repetível que faz peça sem logo parecer da marca.
+6. **Tipografia** — a fonte oficial nomeada, com a hierarquia em uso.
+7. **Sinalização** — fachada e leitura à distância, quando o negócio tem ponto físico.
+8. **Papelaria** — cartão e documento onde a marca assina compromisso.
+9. **Mockups de aplicação** — o sistema nos pontos reais de contato, fechando a prova.
+
+O efeito é de checklist falado: quem assiste entende em segundos que identidade é sistema com nove entregas nomeáveis, não "um logo". Isso também serve de espelho de escopo em proposta — item que entra no inventário é item que precisa existir na entrega e no preço.
+
+Limite do formato: inventário prova escopo, não raciocínio. Sem problema, ideia central e fechamento, ele impressiona designer e não convence dono de negócio. O uso forte é híbrido — abrir com a frase do problema ou da ideia (gancho do roteiro narrativo), rodar o inventário como prova no meio e fechar com uma chamada só. E só entra no inventário o que foi entregue de verdade: nomear sinalização ou papelaria que o cliente não recebeu transforma prova em promessa.
 
 ### Regras duras do case
 
