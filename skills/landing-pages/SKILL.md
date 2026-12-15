@@ -1,6 +1,6 @@
 ---
 name: landing-pages
-description: Cria landing page que não parece feita por IA — direção visual própria, estrutura editorial, mobile-first e CTA único — incluindo o formato Presença Rápida da Able Branding e o uso crítico de bibliotecas de componentes de interface (shadcn/ui, Magic UI, Animate UI, Aceternity UI, HeroUI) personalizadas com tokens da marca para não virar template genérico. Use quando o usuário pedir landing page, página de vendas, site de uma página, página de captura, redesign de página existente ou avaliação de biblioteca de componentes de UI.
+description: Cria landing page que não parece feita por IA — direção visual própria, estrutura editorial, mobile-first e CTA único — incluindo o formato Presença Rápida da Able Branding, o uso crítico de bibliotecas de componentes de interface (shadcn/ui, Magic UI, Animate UI, Aceternity UI, HeroUI) personalizadas com tokens da marca para não virar template genérico, e movimento com propósito (editorial motion, scroll storytelling, portfolio showcase, animated gallery, scroll reveal) sem sacrificar leitura, conversão nem performance mobile. Use quando o usuário pedir landing page, página de vendas, site de uma página, página de captura, redesign de página existente, animação de site/seção ou avaliação de biblioteca de componentes de UI.
 ---
 
 # Landing Pages sem cara de IA
@@ -85,6 +85,35 @@ Depois de personalizar, rode o verificador anti-template (Hallmark/`sloplint`, q
 - **Performance** — cada biblioteca e efeito entra no peso da página. Landing de negócio local vive de celular e rede móvel: meça o carregamento com os componentes reais, não com a página vazia.
 - **Manutenção** — copia-e-personaliza (shadcn) significa código seu para manter; biblioteca fechada significa atualização e quebra na mão de terceiro. Escolha sabendo quem paga a conta depois.
 - **Licença** — confira a licença de cada biblioteca e de cada bloco/template antes de uso comercial em cliente: "open source" e "grátis para baixar" nem sempre cobrem revenda, template de cliente ou remoção de crédito. Registre a licença no projeto, como qualquer fonte ou imagem.
+
+## Movimento com propósito: animar a leitura, não a página
+
+Animação em landing não é enfeite nem prova de modernidade: é hierarquia em movimento. O teste é simples — se tirar a animação e a página perder entendimento, ela tinha função; se perder só "efeito", era ruído. Movimento bom guia o olho para a próxima informação e para o CTA; movimento ruim atrasa a leitura, esconde conteúdo atrás de espera e cobra performance do celular de quem deveria converter.
+
+### Cinco padrões e quando cada um serve
+
+1. **Editorial motion** — título, imagem e texto entram com ritmo de revista: linhas que sobem, máscara que revela, número que conta. Serve para hero e abertura de seção com uma ideia só; é o padrão mais próximo da direção editorial desta skill. Risco: virar coreografia em toda seção e cansar antes do CTA.
+2. **Scroll storytelling** — a rolagem avança uma narrativa em capítulos (problema → virada → prova → oferta), com elemento fixo que muda de estado. Serve quando a oferta precisa de explicação em sequência, não de lista. Risco: prender o usuário num trilho longo; quem já quer comprar precisa de atalho visível para o CTA o tempo todo.
+3. **Portfolio showcase** — trabalhos entram grandes, um por vez, com transição que valoriza a peça. Serve para portfólio, case e antes/depois, onde a imagem é a prova. Risco: imagem pesada animando em rede móvel; comprima e carregue sob demanda, ou a vitrine vira espera.
+4. **Animated gallery** — grade ou trilho de imagens em movimento contínuo ou ao passar o dedo/mouse. Serve para volume visual (ambientes, produtos, bastidores) quando nenhuma imagem sozinha carrega a página. Risco: movimento perpétuo compete com o texto ao lado e enjoa; galeria que nunca para pede pausa e respeito a `prefers-reduced-motion`.
+5. **Scroll reveal** — cada bloco aparece ao entrar na tela (fade, subida curta, linha que desenha). É o padrão mais seguro e o que menos aparece como "animação": serve para qualquer seção de leitura. Risco: revelar devagar demais ou esconder conteúdo de quem rola rápido; reveal é confirmação de chegada, não portão.
+
+Escolha **um padrão dominante por página** e, no máximo, um de apoio. Cinco padrões juntos não é repertório, é feira.
+
+### Método: uma seção por vez, com material exato
+
+1. **Comece por uma seção** — a que mais ganha com movimento (geralmente hero ou prova), aprove, e só então decida se a próxima merece. Animar a página inteira de uma vez esconde onde o movimento ajuda e onde atrapalha.
+2. **Entregue o material exato** — imagens finais (não placeholder), copy fechada palavra por palavra e uma referência de movimento nomeada ("entra como a capa da referência X: linha sobe, imagem abre em máscara"). Pedido vago ("anima aí, bem moderno") devolve o efeito padrão de todo mundo.
+3. **Prévia mobile antes de mais animação** — veja a seção animada no celular, na rede real se possível, antes de animar a seguinte. Se no mobile o movimento atrasa, trava ou empurra o CTA para fora da primeira tela, corta-se o movimento, não o conteúdo.
+4. **Repita o ciclo seção a seção** — cada nova animação passa pelo mesmo teste: função nomeada, prévia mobile, custo de performance aceito.
+
+### Regras duras de movimento
+
+- **Leitura e conversão mandam** — nenhum texto essencial espera animação para existir; CTA visível e clicável desde o primeiro instante, sem depender de entrada coreografada.
+- **Performance mobile é critério de aprovação** — animação que derruba fluidez em celular intermediário ou infla o carregamento sai, mesmo bonita no desktop. Prefira transformar posição/opacidade (barato para o navegador) a animar tamanho, sombra e blur em área grande.
+- **`prefers-reduced-motion` sempre** — quem pediu menos movimento no sistema recebe a página estática e completa, não uma versão quebrada. Conteúdo escondido atrás de animação que não roda é conteúdo perdido.
+- **Uma vez, não em loop** — entrada acontece uma vez; repetir a cada volta da rolagem transforma leitura em espetáculo. Loop só em galeria, com pausa.
+- **Movimento não salva oferta fraca** — página sem prova nem promessa clara continua sem converter, só que mexendo. Direção e copy primeiro, animação depois, como no fluxo desta skill.
 
 ## Armadilhas
 
