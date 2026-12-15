@@ -1,6 +1,6 @@
 ---
 name: edicao-de-video-ia
-description: Edição de vídeo curto assistida por IA e código, sem abrir linha do tempo — pasta de estúdio organizada (brutos, referência, exportação), roteiro com gancho nos primeiros segundos, cortes por silêncio e ritmo com FFmpeg, legenda sincronizada com Whisper revisada à mão, animação de texto e transição em código a partir de folha de estilo própria da marca, narração TTS e clonagem de voz local custo zero com licença conferida e consentimento, prévia antes do render final, formatos 9:16 com áreas de segurança e áudio licenciado, tudo custo zero primeiro. Use quando o usuário pedir editar reel/vídeo curto com IA, legendar vídeo automaticamente, cortar silêncio, animar texto em código, narrar com voz sintética, clonar a própria voz localmente sem mensalidade ou montar fluxo de edição sem editor tradicional.
+description: Edição de vídeo curto assistida por IA e código, sem abrir linha do tempo — pasta de estúdio organizada (brutos, referência, exportação), roteiro com gancho nos primeiros segundos, cortes por silêncio e ritmo com FFmpeg, legenda sincronizada com Whisper revisada à mão, animação de texto e transição em código a partir de folha de estilo própria da marca, narração TTS e clonagem de voz local custo zero com licença conferida e consentimento, prévia antes do render final, formatos 9:16 com áreas de segurança e áudio licenciado, tudo custo zero primeiro, e estúdio permanente no Antigravity em quatro etapas (pasta originais/referências/finalizados, HyperFrames Apache-2.0 local, FFmpeg, Whisper e Edge TTS só para prévia por falta de licença comercial, identidade de edição como regras do projeto, produzir de voz/roteiro com prévia e ajustes). Use quando o usuário pedir editar reel/vídeo curto com IA, legendar vídeo automaticamente, cortar silêncio, animar texto em código, narrar com voz sintética, clonar a própria voz localmente sem mensalidade, montar estúdio de edição no Antigravity ou fluxo de edição sem editor tradicional.
 ---
 
 # Edição de vídeo com IA e código: estúdio em pasta, não linha do tempo
@@ -107,6 +107,59 @@ Leitura prática: para narração de cliente sem clonar ninguém, **Kokoro** é 
 - **Roteiro escrito para ser ouvido** — frases curtas, pontuação que marca respiro, número e sigla escritos como se fala. TTS lê o que está escrito, inclusive o que você não queria dizer.
 
 E o limite prático: voz genérica sem direção derruba retenção. Se o formato vive de presença, grave a sua; TTS e clone são ponte, não substitutos de rosto e voz próprios.
+
+## Estúdio de edição no Antigravity: quatro etapas organizadas
+
+Quando o agente de código mora no Antigravity (ou equivalente), o estúdio deixa de ser só pasta de vídeo avulso e vira projeto permanente: o agente lê as regras do projeto, executa corte, legenda, animação e narração, e o humano aprova prévia. O método em quatro etapas, sem depender de comunidade paga nem de funil de comentário:
+
+### Etapa 1 — Pasta do estúdio com lugar para cada coisa
+
+```text
+estudio-video/
+  originais/       gravações e áudios de voz, intactos, nomeados por data/tema
+  referencias/     2–3 vídeos de referência anotados + folha de estilo
+  roteiros/        roteiro aprovado de cada vídeo, escrito para ser ouvido
+  projetos/        uma subpasta por vídeo (composição, lista de cortes, legenda)
+  previas/         renders de conferência em baixa resolução
+  finalizados/     arquivo final por canal + capa + .srt
+  REGRAS.md        identidade de edição do projeto (ver etapa 3)
+```
+
+Original nunca é sobrescrito; prévia e finalizado são arquivos novos, nomeados com conteúdo e versão. A pasta é a memória do estúdio: vídeo novo nasce do mesmo lugar, com as mesmas regras.
+
+### Etapa 2 — Papel de cada ferramenta (verificado dez/2026)
+
+| Ferramenta | Papel no estúdio | Custo e licença |
+|---|---|---|
+| **HyperFrames** (HeyGen) | Composição em HTML/CSS/JS renderizada para MP4 determinístico; título, legenda animada, transição e motion com identidade própria, editável pelo agente | Framework open source **Apache-2.0, uso comercial liberado**, roda local com Node 22+ e FFmpeg, sem taxa por render. O Studio hospedado tem plano gratuito com créditos e Pro pago — a rota custo zero é o framework local, não o serviço |
+| **FFmpeg** | Corte por silêncio, montagem por lista, conversão, mux de áudio e legenda | Gratuito, local, licença livre |
+| **Whisper** | Transcrição e legenda sincronizada | Gratuito, local; revisão humana obrigatória |
+| **Edge TTS** (`edge-tts`) | Narração rápida a partir do roteiro, vozes neurais pt-BR | Biblioteca gratuita, **mas não é API oficial da Microsoft**: acessa o serviço Read Aloud do Edge, e **não há licença publicada que autorize uso comercial/monetizado do áudio**. Serve para prévia e teste interno; para cliente, publicidade ou vídeo monetizado, usar rota licenciada — Kokoro local (Apache-2.0), Chatterbox com consentimento, ou Azure AI Speech pago |
+
+A lição que o reel não conta: ferramenta gratuita no estúdio não significa saída liberada para cliente. HyperFrames local é limpo comercialmente; Edge TTS é o elo fraco jurídico do conjunto, justamente o que mais aparece em tutorial como "grátis".
+
+### Etapa 3 — Identidade de edição vira regra do projeto
+
+Escolha 2–3 vídeos de referência — de preferência os seus que performaram, ou referências de princípio — e traduza o que funciona em regras escritas no `REGRAS.md` do projeto, que o agente lê antes de editar:
+
+- **Ritmo**: duração-alvo, tempo médio por bloco, onde entra pausa e onde corta seco.
+- **Legenda**: fonte, tamanho, posição segura, palavras por vez, cor e uso de destaque.
+- **Título e capa**: escala, entrada, tempo de tela, regra de miniatura legível.
+- **Movimento**: zoom leve, troca de enquadramento, transição padrão — e o que é proibido.
+- **Áudio**: trilha, volume sob a voz, narração própria ou sintética declarada.
+- **Fechamento**: um CTA só, assinatura e formato de exportação por canal.
+
+Regra dura: referência ensina princípio (escala, ritmo, contraste), nunca se copia identidade, fonte-assinatura, animação reconhecível ou voz de outro criador. Identidade de edição é assinatura sua; se o vídeo parece o de outra conta, a regra está errada.
+
+### Etapa 4 — Produzir a partir de voz ou roteiro
+
+1. **Entrada**: áudio de voz gravado ou roteiro escrito — roteiro aprovado antes de editar, sempre.
+2. **Execução pelo agente**: corte, legenda, composição HyperFrames e narração seguindo o `REGRAS.md`.
+3. **Prévia**: render de conferência assistido no celular, som ligado e no mudo, legenda revisada nome a nome.
+4. **Ajustes**: pedir mudança pontual ("título maior", "corte mais rápido neste bloco") sobre a prévia, não recomeçar do zero.
+5. **Render final**: arquivo por canal em `finalizados/`, com capa e `.srt`, original arquivado.
+
+Os limites já registrados valem integralmente neste estúdio: roteiro aprovado antes do corte, legenda automática revisada à mão, voz sintética declarada em cliente/publicidade, nunca clonar voz de terceiro sem consentimento, e licença de cada ferramenta conferida antes de prometer o fluxo a cliente.
 
 ## Formato, segurança e áudio
 
