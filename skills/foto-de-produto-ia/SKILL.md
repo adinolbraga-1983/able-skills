@@ -1,6 +1,6 @@
 ---
 name: foto-de-produto-ia
-description: Gera ou edita foto de produto com IA que parece fotografada, não renderizada — nomeando a textura de cada material (metal escovado, trama de tecido, plástico fosco, vidro e líquido com refração), luz de estúdio com reflexo controlado, fundo e sombra de contato, mantendo forma, rótulo, texto e cor da marca intactos. Use quando o usuário pedir foto de produto com IA, packshot, imagem de e-commerce, campanha de produto, upscale com textura realista ou variação de cenário sem mudar o produto.
+description: Gera ou edita foto de produto com IA que parece fotografada, não renderizada — nomeando a textura de cada material (metal escovado, trama de tecido, plástico fosco, vidro e líquido com refração), luz de estúdio com reflexo controlado, fundo e sombra de contato, mantendo forma, rótulo, texto e cor da marca intactos. Inclui trava de produto em série (ficha de trava repetida palavra por palavra) para série produto+modelo sem o produto mudar entre imagens. Use quando o usuário pedir foto de produto com IA, packshot, imagem de e-commerce, campanha de produto, upscale com textura realista, variação de cenário sem mudar o produto ou série de imagens com modelo e o mesmo produto.
 ---
 
 # Foto de Produto com IA
@@ -16,6 +16,7 @@ Geradores respondem melhor em inglês: monte o raciocínio em português e entre
 - Packshot e imagem de e-commerce (fundo branco, recorte limpo) a partir de foto real do produto.
 - Campanha e social (4:5, 9:16) com o produto em cenário que não foi fotografado.
 - Variações de fundo, estação ou contexto mantendo o mesmo produto reconhecível.
+- Série produto+modelo (campanha, social, e-commerce lifestyle): várias cenas com modelo e o **mesmo** produto, sem o tubo, o rótulo ou o tom mudarem de uma imagem para outra — ver "Trava de produto em série".
 - Upscale e recuperação de textura de foto de produto existente, sem inventar detalhe.
 - Conceito e pré-visualização de embalagem ainda em desenvolvimento (declarado como conceito).
 
@@ -88,6 +89,94 @@ highlights on the stone surface, long softbox reflection along the
 bottle edge. Dark background, warm side light, 4:5 crop with copy
 space above, photorealistic product photography, not a 3D render.
 ```
+
+## Trava de produto em série: produto+modelo sem o produto mudar
+
+Imagem avulsa tolera desvio pequeno; série não. Quando o mesmo produto aparece em várias cenas — sobretudo na mão ou ao lado de modelo — qualquer mudança de tubo, rótulo, cor ou proporção entre uma imagem e outra denuncia a IA e quebra a confiança na marca. A solução não é "pedir com mais ênfase": é travar o produto numa **ficha de trava** e repetir essa ficha **palavra por palavra** em todo prompt da série, variando só o que é cena.
+
+É o mesmo princípio da ficha de consistência de `ensaio-multiplos-angulos-ia`, aplicado ao produto: **trava tudo que não muda, varia uma coisa só.**
+
+### A ficha de trava (escrever uma vez, colar sem editar)
+
+Monte a ficha a partir da foto real de referência e do manual da marca, nesta ordem:
+
+1. **Embalagem**: formato e silhueta (tubo, frasco, pote, caixa), tampa/fecho, material e acabamento nomeados como no bloco de materiais — ex.: "tubo flexível fosco, tampa flip-top branca, ombro arredondado, costura selada no topo".
+2. **Rótulo**: posição e hierarquia exatas (o que está no topo, no centro, na base), texto literal entre aspas — nome, variante, peso/volume, selos — e a ordem de leitura. Texto que não está na ficha, a IA inventa.
+3. **Cor amostrada**: cor da marca tirada da foto real ou do manual, registrada como código quando houver (HEX/Pantone do manual) **e** como descrição visual ("verde-limão vivo, não amarelo") — gerador não lê código com precisão, mas a descrição ancora o tom; o código serve para a sua conferência depois.
+4. **Proporção e escala**: relação altura×largura do produto e escala contra a mão/corpo do modelo — ex.: "tubo de 150 ml, altura aproximada da palma da mão, nunca maior que o antebraço". Escala errada é o erro mais comum com modelo: produto vira miniatura ou garrafa.
+5. **Tom da série**: temperatura de luz e paleta que se repetem (luz quente de janela, fundo neutro claro), para a série parecer um ensaio só, não dez imagens soltas.
+
+Guarde a ficha num arquivo do projeto (`trava-produto.md`) junto da foto de referência. Prompt da série = ficha colada + bloco da cena. Se precisar corrigir a ficha, corrija o arquivo e **regenere a série inteira** — corrigir só uma imagem recria o desvio que a trava existia para evitar.
+
+### O que varia (e só isso)
+
+- **Cena**: fundo, superfície, contexto de uso, props que não competem com o rótulo.
+- **Luz**: direção e qualidade, dentro do tom travado.
+- **Modelo**: pose, enquadramento, mão segurando, aplicando, ao lado do produto — com a escala da ficha respeitada. Se o modelo também precisa ser o mesmo em toda a série, ele ganha ficha própria (ver `ensaio-multiplos-angulos-ia`); não misture as duas fichas num parágrafo só.
+- **Enquadramento**: 4:5, 9:16, close no rótulo, plano aberto — proporção final desde a origem, como no fluxo.
+
+Uma variação por geração. Mudou cena **e** luz **e** pose ao mesmo tempo e o produto desviou, você não sabe qual bloco puxou o desvio.
+
+### Prompts-modelo da série (originais, em português)
+
+Preencha os colchetes uma vez na ficha; depois só troque o bloco final de cena. Se o gerador responder melhor em inglês, traduza a ficha inteira uma vez e trave a tradução — o que não pode é retraduzir a cada prompt.
+
+Ficha de trava (colar idêntica em todos):
+
+```
+Produto travado, idêntico em todas as imagens da série: [tubo/frasco/pote]
+de [material e acabamento], [formato e tampa], rótulo [posição] com o
+texto exato "[NOME]", "[variante]" e "[peso/volume]" nesta ordem, cor da
+marca [descrição do tom, ex.: verde-limão vivo, nunca amarelo], proporção
+[altura x largura] e escala de [referência na mão/corpo]. Não redesenhar
+a embalagem, não trocar fonte, cor, texto nem posição do rótulo.
+```
+
+Cena 1 — modelo segurando, campanha:
+
+```
+[ficha de trava colada aqui]
+Modelo segurando o produto com uma mão, rótulo virado para a câmera e
+totalmente legível, dedos sem cobrir o texto. Luz suave de janela pela
+esquerda, fundo neutro claro, sombra de contato natural, foto publicitária
+realista, lente 85mm, enquadramento 4:5 com respiro acima para título.
+```
+
+Cena 2 — uso/aplicação, social:
+
+```
+[ficha de trava colada aqui]
+Modelo aplicando o produto, produto em primeiro plano nítido e rótulo
+legível, gesto natural sem esconder a embalagem. Mesmo tom de luz da
+série, cenário de banheiro claro e desfocado ao fundo, foto realista,
+enquadramento 9:16.
+```
+
+Cena 3 — produto protagonista, modelo de apoio:
+
+```
+[ficha de trava colada aqui]
+Produto sobre [superfície nomeada] em primeiro plano, modelo desfocado
+ao fundo sem tocar a embalagem. Reflexo controlado sem estouro no
+rótulo, sombra de contato ancorando o produto, foto de campanha
+realista, enquadramento 4:5.
+```
+
+### Conferência da série (antes de entregar qualquer imagem)
+
+1. **Lado a lado com a referência real**: silhueta, tampa, proporção. Desviou, descarta a imagem — não "aceita porque ficou bonita".
+2. **Rótulo letra a letra em 100% de zoom**: nome, variante, peso/volume, selos, ordem dos textos. Mão de modelo cobrindo parte do texto não é desculpa para texto inventado na parte visível.
+3. **Cor comparada entre as imagens da série**, não só contra a referência: amostre a cor da marca em cada imagem entregue; a série inteira tem que ler como o mesmo produto sob a mesma luz.
+4. **Escala contra mão e corpo** em todas as cenas: mesmo produto, mesmo tamanho relativo.
+5. **Tom consistente**: temperatura e paleta da ficha em todas; uma imagem fria no meio da série quente quebra o ensaio.
+
+Reprovou em trava, regenera com a ficha intacta mudando só a cena. Nunca corrija desvio de produto editando a ficha para "combinar" com o erro.
+
+### Modelo, consentimento e declaração
+
+- Modelo gerado por IA é pessoa sintética: **não é cliente, não é depoimento, não assina resultado** ("antes e depois" com modelo sintético é propaganda enganosa, ver "Honestidade comercial").
+- Modelo real identificável só com consentimento — por escrito para uso comercial — e nunca transformar foto de terceiro em "modelo da marca" sem autorização.
+- **Declarar imagem gerada/editada por IA** conforme plataforma e CONAR quando for publicidade; em e-commerce, a foto principal continua sendo o produto real, e a série lifestyle não pode prometer tamanho, textura ou resultado que o produto não tem.
 
 ## Honestidade comercial
 
