@@ -1,6 +1,6 @@
 ---
 name: agente-de-codigo-gratis
-description: Monta agente de código no terminal sem mensalidade pelas duas rotas custo zero — OpenCode + Nemotron 3 Ultra da NVIDIA via chave gratuita, ou Freebuff financiado por anúncios — com limites e privacidade declarados. Use quando o usuário quiser programar com IA de graça, alternativa ao Claude Code/Codex, ou automatizar tarefa repetitiva de código sem pagar assinatura.
+description: Monta agente de código no terminal sem mensalidade pelas duas rotas custo zero — OpenCode + Nemotron 3 Ultra da NVIDIA via chave gratuita, ou Freebuff financiado por anúncios — e computação gratuita na nuvem (Kaggle Notebooks, Colab) para rodar modelo aberto pesado em teste, com cotas, limites e privacidade declarados. Use quando o usuário quiser programar com IA de graça, alternativa ao Claude Code/Codex, GPU/TPU gratuita, ou automatizar tarefa repetitiva de código sem pagar assinatura.
 ---
 
 # Agente de Código Grátis
@@ -55,6 +55,43 @@ Na rota Freebuff, o cuidado dobra. Alguns dos modelos servidos **retêm prompts 
 
 Regra dura: **nunca código confidencial de cliente, segredo, credencial ou dado pessoal no Freebuff** — nem em comentário, nem em nome de arquivo, nem em variável de ambiente que o agente possa ler. Use-o para projeto próprio, código aberto, protótipo descartável e aprendizado. Se a tarefa encosta em cliente, a rota é a 1 (com os limites dela) ou modelo pago com política clara — e, para dado sensível de verdade, nenhuma nuvem gratuita.
 
+## Computação gratuita na nuvem: Kaggle e Colab
+
+Agente de terminal resolve código; não resolve **máquina**. Quando o gargalo é rodar modelo aberto pesado, treinar, gerar lote de imagem ou testar o que o Mac não aguenta, a rota custo zero é notebook na nuvem com GPU/TPU emprestada. Quem paga é o Google, para manter a comunidade e o funil para a nuvem paga. O preço é cota, fila, sessão que morre e dado fora da sua máquina.
+
+### Kaggle Notebooks (verificado dez/2026)
+
+Os números do reel conferem, com contexto:
+
+| Recurso | O que entrega de graça |
+|---|---|
+| CPU | 4 núcleos, 30 GB de RAM, sessão de até 12 h |
+| GPU | 2× NVIDIA T4 (16 GB cada), 29 GB de RAM, sessão de até 12 h, cota de ~30 h/semana (às vezes mais, conforme demanda) |
+| TPU | TPU de 8 núcleos, sessão de até 9 h, cota de até 20 h/semana; a VM documentada chega a 330 GB de RAM |
+| Disco salvo | 20 GB em `/kaggle/working`; fora dali é rascunho e some no fim da sessão |
+| Ociosidade | Sessão interativa morre após ~20 min sem editar/rodar; sessão aberta consome cota |
+
+- **"Projeto rodando sozinho"** é o *Save & Run All*: o notebook roda inteiro como sessão própria, sem você olhando, dentro do teto de 12 h (9 h na TPU). Dá para agendar reexecução. Não é servidor 24/7: acabou a cota ou a sessão, acabou.
+- Disponibilidade não é garantida: em horário de pico pode haver fila. Cota e hardware mudam sem aviso; confira o que sua conta mostra em Settings → Accelerator antes de planejar.
+- Notebook e dataset nascem privados, mas a conta é pessoal e o conteúdo fica nos servidores do Google/Kaggle. Notebook tornado público vira open source (Apache 2.0) — confira a visibilidade antes de subir qualquer coisa.
+- **Termos de uso (o limite que o reel não conta): uso pessoal, interno e não comercial, não em nome de terceiro.** Ou seja: estudo, teste e projeto próprio, sim; produção de cliente rodando no Kaggle, não. Dado confidencial de cliente, nunca.
+
+### Google Colab gratuito (verificado dez/2026)
+
+- GPU típica: 1× NVIDIA T4 (16 GB) **quando há disponibilidade** — o Google não garante hardware nem publica a cota gratuita; limite é dinâmico e uso pesado bloqueia GPU por um dia ou mais.
+- Sessão de até ~12 h, ociosidade derruba bem antes (~90 min relatados), ~12–13 GB de RAM. Disco da sessão é apagado no fim: salve no Drive.
+- Vantagem: integração com Google Drive e familiaridade. Desvantagem: imprevisibilidade — planejar entrega em cima de cota não publicada é aposta.
+- Recurso de IA do Colab coleta prompts/código de quem usa; trate como qualquer nuvem gratuita: nada confidencial.
+
+### Para que serve no fluxo de quem cria
+
+- **Testar modelo aberto pesado** que não cabe no Mac (LLM quantizado maior, modelo de imagem/vídeo aberto) antes de decidir pagar API ou hardware.
+- **Lote descartável**: gerar variações, processar dataset público, treino curto de LoRA de estudo, benchmark.
+- **Aprender**: notebook de referência rodando sem instalar nada.
+- Não serve para: produção de cliente (termos do Kaggle vedam uso comercial; Colab gratuito não garante disponibilidade), serviço contínuo/API para terceiros, dado pessoal ou confidencial, prazo fechado com cliente.
+
+Regra prática: Kaggle quando quer cota publicada e sessão longa previsível; Colab quando quer rapidez e Drive. Nos dois, checkpoint salvo fora da sessão (Drive ou download) a cada etapa importante — sessão gratuita morre sem pedir licença.
+
 ## Como trabalhar com o agente
 
 - Um objetivo por sessão, com critério de pronto verificável ("rode e mostre a saída", "a página abre sem erro no console").
@@ -88,6 +125,8 @@ Existe e é oficial: 6 meses do plano topo da Anthropic para mantenedores open-s
 - "Isso aqui é tarefa pro gratuito ou pro Claude pago? Justifica pelo risco e pela qualidade."
 - "Testa o Freebuff nesse protótipo descartável e me diz se a cota diária aguenta meu ritmo."
 - "Esse projeto pode ir pro agente com anúncios ou tem código de cliente no meio?"
+- "Isso cabe numa sessão gratuita do Kaggle ou preciso pagar GPU? Calcula pela cota."
+- "Monta o notebook de teste desse modelo aberto no Kaggle, com checkpoint salvo."
 
 ## Critério de escolha rápido
 
@@ -97,3 +136,5 @@ Existe e é oficial: 6 meses do plano topo da Anthropic para mantenedores open-s
 | Teste rápido, tarefa avulsa, projeto próprio ou aberto | Freebuff (grátis, com anúncios) |
 | Arquitetura, design fino, código de cliente sensível | Modelo de fronteira pago |
 | Dado confidencial ou segredo | Nenhuma rota gratuita — local, manual ou pago com política clara |
+| Rodar/testar modelo aberto pesado, estudo, lote descartável | Kaggle Notebooks (cota publicada) ou Colab gratuito |
+| Produção de cliente ou serviço contínuo | Nenhuma nuvem gratuita — termos e disponibilidade não sustentam |
