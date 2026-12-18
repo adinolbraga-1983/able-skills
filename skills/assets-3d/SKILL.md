@@ -102,3 +102,6 @@ Motor 3D headless feito para agente de IA (ex.: Sculta, código aberto GPL-3.0, 
 
 - Asset gratuito acelera cena e conceito; direção de arte, luz e acabamento continuam sendo o trabalho que o cliente paga.
 - Catálogo gratuito tem buraco: objeto muito específico ou marca registrada não vai estar lá, e modelar é o caminho certo.
+
+## Mundos 3D com agente (2026-12-18)
+Pipeline aberto: MapAnything (Meta, Apache 2.0) reconstrói cena em escala de fotos/vídeo; Blender MCP conecta o agente ao Blender; Hunyuan3D-2 (Tencent) foto vira modelo com textura; UniRig (MIT) rig automático; Poly Haven CC0 dentro do fluxo. Código grátis não é compute grátis: modelos pesados pedem GPU; no Mac, testar leve ou nuvem gratuita com limite. Auditar antes de instalar.
