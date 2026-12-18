@@ -197,3 +197,9 @@ Reprovou em trava, regenera com a ficha intacta mudando só a cena. Nunca corrij
 ## Limites honestos
 
 Rótulo pequeno e texto fino ainda quebram com frequência; reflexo em vidro e metal é o ponto fraco dos geradores; cor gerada desvia da cor real e exige conferência manual; e nenhuma variação de cenário substitui a foto real quando o que está à venda é a textura, o caimento ou a cor exata do produto. A IA acelera cenário, luz e variação — a verdade do produto continua vindo da foto dele.
+
+## Close-up 8K sem inventar detalhe (2026-12-18)
+Ao ampliar detalhe de produto com IA, o modelo tende a inventar foil, relevo e textura de outro material. Prompt deve mandar reconstruir só o detalhe que já existe: bordas nítidas e textura real do material, design, cores e texto exatamente iguais. Trocar só o alvo entre colchetes: logo, costura, tampa, sola. Conferir rótulo letra por letra em zoom 100% antes de entregar.
+
+## Foto de comida premium (2026-12-18)
+Transformar foto comum de prato em foto de cardápio: ângulo alto quase zenital, prato levemente fora do centro, superfície escura fosca com muito espaço vazio, uma luz suave lateral caindo para sombra, brilho nos molhos e cor natural rica. O prato fica exatamente como foi montado; espaço vazio reservado para texto.
