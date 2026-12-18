@@ -203,3 +203,6 @@ Limite do formato: inventário prova escopo, não raciocínio. Sem problema, ide
 ## Limites honestos
 
 Identidade não conserta produto, preço nem atendimento: ela amplifica o que a empresa já é, para o bem e para o mal. Estratégia bem feita reduz risco, não elimina gosto: aprovação de marca tem componente subjetivo e o processo precisa de decisão nomeada do lado do cliente. E sistema vivo pede manutenção — marca que muda de público ou de oferta precisa revisitar posicionamento, não só trocar a cor.
+
+## Padrão de mockup (2026-12-18)
+Danilo pediu mockup no padrão de apresentação de estúdio: peça real em contexto real, fotografia densa e editorial, respiro, sem cara de template nem slop de IA. Referência: carrossel @itsdesignare de sites de mockup com diretrizes. Mockup genérico foi rejeitado por ele como "muito ruim, muito slop" na apresentação Elevelife de 2026-12-18.
