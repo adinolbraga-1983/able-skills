@@ -138,3 +138,6 @@ Existe e é oficial: 6 meses do plano topo da Anthropic para mantenedores open-s
 | Dado confidencial ou segredo | Nenhuma rota gratuita — local, manual ou pago com política clara |
 | Rodar/testar modelo aberto pesado, estudo, lote descartável | Kaggle Notebooks (cota publicada) ou Colab gratuito |
 | Produção de cliente ou serviço contínuo | Nenhuma nuvem gratuita — termos e disponibilidade não sustentam |
+
+## Harness² — agente que melhora o próprio harness (2026-12-17)
+Framework open source do Google Research (github.com/google-research/harness2, Apache 2.0, não é produto oficial suportado). Otimiza o sistema ao redor do modelo — prompt, guardrails, memória, skills, ferramentas, subagentes, scripts, plugins — sem mexer nos pesos. Loop Propose–Probe–Compose: propõe edições, testa em contextos isolados, compõe o que melhorou; lições persistem para tarefas futuras. Requer Linux, Python 3.12 e uv; executores OpenCode e Codex; editor padrão Claude. Custo real: cada rodada multiplica chamadas de API — "grátis" é o código, não a inferência. Testar em tarefa repetitiva e mensurável antes de adotar; nunca em material confidencial sem revisar o que é gravado na memória de lições.
