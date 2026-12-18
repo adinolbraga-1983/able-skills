@@ -118,3 +118,6 @@ A mesma estrutura em português, para raciocinar antes de traduzir: sujeito conc
 - Consistência de personagem é aproximação, não identidade garantida; série longa pede referência fixa ou treino dedicado, com custo declarado.
 - Retrato gerado substitui banco de imagem e conceito; não substitui fotografia de pessoa real, produto real ou prova de resultado.
 - Custo zero serve para testar prompt e conceito; peça final de cliente pode pedir modelo pago com licença comercial — declare antes, não depois.
+
+## Detalhe por nível de zoom (2026-12-18)
+Detalhe real não vem de escrever "8K": cada nível de zoom pede instrução própria e concreta — fibra da íris e anel limbal no olho, brilho natural de oleosidade no nariz, borda do lábio, penugem na bochecha, luz correndo em fios individuais do cabelo. Nomear a anatomia, não o superlativo.
