@@ -86,6 +86,15 @@ A luz decide mais que a lente. Especifique qualidade, direção e hora:
 - **Blue hour**: azul profundo com luz artificial acesa. Cidade, imóvel premium, tecnologia.
 - **Flash direto** ("direct on-camera flash, harsh shadows"): estética anos 90/2000, festa, moda jovem. Assinatura forte; em peça corporativa, parece foto errada.
 - **Neon / luz prática na cena**: cor na pele e no fundo, clima noturno. Beleza, música, game. Cuidado com pele tingida demais.
+- **Rembrandt**: luz lateral alta, triângulo de luz na bochecha em sombra. Retrato dramático, autoridade, cinema clássico.
+- **Chiaroscuro / low-key**: fundo preto, um feixe só modelando o rosto ou produto. Premium, mistério, lançamento.
+- **High-key**: tudo claro, sombra mínima. Beleza limpa, saúde, produto claro sobre claro.
+- **Janela lateral com cortina (gobo)**: faixas de luz e sombra projetadas. Editorial, imóvel, clima de manhã real.
+- **Luz de vela / fogo**: quente, tremulante, íntima. Gastronomia noturna, hotelaria, romance — pele laranja demais é o risco.
+- **Luz subaquática / cáustica**: reflexo ondulado de piscina na pele e na parede. Verão, beleza, bebida gelada.
+- **Silhueta de contraluz total**: forma sem detalhe. Abertura de filme, esporte, pôr do sol — só funciona se a forma conta a história.
+
+Regra de repertório: nomeie **um** estilo de luz por prompt, com direção e qualidade. Empilhar três estilos contraditórios devolve a média chapada que você queria evitar. Em vídeo, o estilo se mantém na cena inteira; troca de luz é corte, não transição.
 
 ## Filme, sensor e grão
 
