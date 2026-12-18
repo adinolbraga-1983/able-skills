@@ -72,3 +72,12 @@ Em vídeo com IA, prompt simples vence prompt "profissional": quem está na cena
 
 ## Plano sequência com IA (2026-12-18)
 Cena contínua sem cortes a partir de um único prompt: a câmera atravessa ambientes e a ação escala a cada segundo, prendendo atenção até o fim. Estruturar o prompt como trajeto: ponto de partida, cada ambiente que a câmera cruza, o que muda em cada um, clímax e fecho, mantendo personagem, luz e estilo constantes. Danilo quer usar num vídeo futuro dele: quando ele mandar a ideia, montar o trajeto cena a cena antes de gerar e declarar custo por segundo.
+
+## Animação em camadas de papel (2026-12-18)
+Estilo paper cut: cena montada camada por camada caindo no lugar, cor mudando a cada camada, profundidade por sobreposição e sombra suave. Prompt deve descrever ordem das camadas, paleta por etapa e ritmo de queda. Kit pago de terceiro não é necessário; o efeito se descreve e se gera.
+
+## Direção antes do prompt (2026-12-18)
+Filme com IA de alto nível nasce da direção, não do prompt solto: cada frame com intenção, lente, luz e movimento decididos antes de gerar, continuidade entre cenas e seleção dura do que fica. Prompt é execução; direção é o trabalho.
+
+## Mesmo personagem, vários estilos de animação (2026-12-18)
+Um personagem e uma cena travados, variando só o estilo de animação por versão (2D, 3D, stop motion, anime, aquarela, pixel, clay, desenho técnico): vira demonstração de repertório e teste de direção com custo baixo. Trave personagem, roupa, cenário e ação; mude só o bloco de estilo.
