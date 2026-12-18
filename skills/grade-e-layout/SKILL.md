@@ -107,3 +107,6 @@ Em vez de pagar plugin para desenhar guia, monte uma vez a sua biblioteca:
 ## Limites honestos
 
 Grade não salva conceito fraco nem texto ruim — ela expõe os dois mais rápido, o que já é serviço. Formato novo de plataforma muda área de segurança sem avisar: confira a interface atual antes de fechar série longa. E biblioteca própria exige uma tarde de montagem e disciplina de uso; quem não duplica o modelo volta a pagar o custo no olho, plugin ou não.
+
+## Psicologia do olhar (2026-12-18)
+Espaço em branco guia, hierarquia ordena, cor emociona e o efeito Von Restorff faz o diferente ser lembrado: um elemento que quebra o padrão por peça, não cinco. Design que prende é cérebro, não enfeite.
