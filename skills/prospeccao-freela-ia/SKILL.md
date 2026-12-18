@@ -180,6 +180,18 @@ Reel de "4 certificações gratuitas de Anthropic, OpenAI, Google e IBM para o c
 - **Depender só da plataforma** — taxa, leilão e mudança de regra decidem sua renda; canal próprio é o seguro.
 - **Auto-apply pago em dólar** — candidatura em massa sem revisão, com preço escondido até o login, achatando posicionamento sênior e arriscando a conta nos sites de vaga.
 
+## SDR com IA fora da plataforma: cinco tempos
+
+Prospecção direta (Instagram, WhatsApp, e-mail) com agente de IA funciona como SDR assistido, não como robô de spam. O fluxo em cinco tempos:
+
+1. **Cliente ideal por escrito** — perfil, dor visível e o que ele precisa comprar; sem isso, a IA prospecta todo mundo e não convence ninguém.
+2. **Análise pública de cada perfil** — postagens, bio e site dizem onde dói: presença fraca, identidade inconsistente, oferta confusa. Só dado público, sem raspar contato privado.
+3. **Mensagem curta no seu jeito de falar** — uma por perfil, nomeando o problema observado, sem texto genérico detectável e sem promessa inventada.
+4. **Qualificação uma pergunta por vez** — a conversa descobre se há venda; interrogatório espanta, pergunta certa avança.
+5. **Follow-up com hora certa** — retorno agendado e registrado, com resumo da conversa entregue ao humano, que entra só para fechar.
+
+Regras duras: nenhuma mensagem sai sem aprovação humana do texto e do destinatário; volume baixo e mirado vence disparo em massa, que queima conta e reputação; parar no primeiro "não"; respeitar LGPD e os termos de cada canal. Lead "pronto" é alegação de reel até a sua própria taxa de resposta provar.
+
 ## Limites honestos
 
 Plataforma de freela entrega demanda pronta e cobra por isso em taxa, concorrência e pressão de preço. Para profissional sênior, ela funciona melhor como canal de entrada, prova social e receita complementar do que como base única de renda — margem e posicionamento de especialista se constroem também fora do leilão, com conteúdo, indicação e cliente direto. IA acelera triagem, rascunho e entrega; não cria reputação, não negocia por você e não transforma projeto mal precificado em bom negócio. A conta da meta, feita com conversão e ticket reais, é o que separa rotina de prospecção de aposta.
