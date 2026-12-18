@@ -195,3 +195,9 @@ Regras duras: nenhuma mensagem sai sem aprovação humana do texto e do destinat
 ## Limites honestos
 
 Plataforma de freela entrega demanda pronta e cobra por isso em taxa, concorrência e pressão de preço. Para profissional sênior, ela funciona melhor como canal de entrada, prova social e receita complementar do que como base única de renda — margem e posicionamento de especialista se constroem também fora do leilão, com conteúdo, indicação e cliente direto. IA acelera triagem, rascunho e entrega; não cria reputação, não negocia por você e não transforma projeto mal precificado em bom negócio. A conta da meta, feita com conversão e ticket reais, é o que separa rotina de prospecção de aposta.
+
+## SDR de voz com IA (2026-12-18)
+Agente de voz que recebe e faz ligação: atende fora do horário, liga para o lead logo após o formulário, tenta de novo se não atender, qualifica, anota e agenda reunião. Velocidade de resposta é o argumento central. Para a Able: só com consentimento e base legal LGPD, identificação clara de que é IA, humano fecha, custo por minuto declarado antes. Alegação de conversão é do vendedor, não fato.
+
+## Concorrente não é o barato (2026-12-18)
+Se o cliente compara com sobrinho, Canva ou IA, o problema é a apresentação: quem vende arquivo compete por preço. Venda decisão de negócio (posicionamento, diferenciação, marca que sustenta preço) antes de falar valor. Quem só quer quebra-galho, deixe ir; volta quando o problema aparecer.
