@@ -66,3 +66,9 @@ Nomes e versões mudam rápido: confirme o catálogo e o preço vigentes no prov
 
 - IA acelera conceito e variação; direção de arte, seleção e acabamento continuam sendo o trabalho.
 - Se o orçamento é zero de verdade, o entregável é conceito e teste — peça final de cliente pede modelo pago ou produção tradicional, e isso se declara antes, não depois.
+
+## Prompt de vídeo simples (2026-12-18)
+Em vídeo com IA, prompt simples vence prompt "profissional": quem está na cena, de onde vem a luz e o que acontece, em uma ou duas frases. Evitar "cinematic", "8K", "ultra realista" — piora e plastifica a pele. Texto na tela: entre aspas + "exatamente". Se a legenda entra depois, fechar com "sem legendas, sem texto na tela". Referências de imagem ajudam consistência; rosto de pessoa real só com consentimento.
+
+## Plano sequência com IA (2026-12-18)
+Cena contínua sem cortes a partir de um único prompt: a câmera atravessa ambientes e a ação escala a cada segundo, prendendo atenção até o fim. Estruturar o prompt como trajeto: ponto de partida, cada ambiente que a câmera cruza, o que muda em cada um, clímax e fecho, mantendo personagem, luz e estilo constantes. Danilo quer usar num vídeo futuro dele: quando ele mandar a ideia, montar o trajeto cena a cena antes de gerar e declarar custo por segundo.
