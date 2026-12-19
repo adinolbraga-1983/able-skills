@@ -124,3 +124,6 @@ Fonte nova entra no repertório, não direto na marca. Antes de usar em cliente:
 - Par bonito em referência foi testado com a palavra do autor, não com o seu texto, formato e cliente.
 - Fonte gratuita excelente existe em quantidade; o gargalo é licença conferida e acento testado, não oferta.
 - Tipografia não salva copy fraca: hierarquia organiza a leitura, não cria o argumento.
+
+## Fonte fala antes da marca (2026-12-18)
+Cada estilo tipográfico comunica personalidade antes da leitura: moderna, confiável, luxo, ousada, pessoal. Escolha pelo que a marca precisa parecer, não pelo que é bonito isolado.
