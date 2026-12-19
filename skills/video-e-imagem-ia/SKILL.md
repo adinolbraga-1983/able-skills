@@ -81,3 +81,6 @@ Filme com IA de alto nível nasce da direção, não do prompt solto: cada frame
 
 ## Mesmo personagem, vários estilos de animação (2026-12-18)
 Um personagem e uma cena travados, variando só o estilo de animação por versão (2D, 3D, stop motion, anime, aquarela, pixel, clay, desenho técnico): vira demonstração de repertório e teste de direção com custo baixo. Trave personagem, roupa, cenário e ação; mude só o bloco de estilo.
+
+## Comandos slash de direção (2026-12-18)
+Empilhar comandos curtos de câmera, ação e estética (/tracking-shot, /macro-details, /match-cut, /iphone-realism) funciona como receita repetível de comercial. Monte a pilha por objetivo: UGC natural, comercial cinematográfico ou POV de produto, e trave consistência do produto.
